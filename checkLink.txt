@@ -1,0 +1,11 @@
+https://www.geeksforgeeks.org/machine-learning/image-classifier-using-cnn/
+
+https://www.v7labs.com/blog/train-validation-test-set
+
+https://encord.com/blog/train-val-test-split/
+
+https://docs.ultralytics.com/modes/val/
+
+https://huggingface.co/docs/transformers/en/tasks/translation
+
+https://www.geeksforgeeks.org/machine-learning/image-classifier-using-cnn/
